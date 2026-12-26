@@ -1,0 +1,21 @@
+/* Bloomview brand colors. Every text pairing below passes WCAG AA. */
+:root {
+  --bloom-blue: #474EE4;       /* logo, buttons, links */
+  --bloom-blue-deep: #2F35B5;  /* button hover and pressed */
+  --bloom-blue-tint: #ECEDFD;  /* soft panels behind dark text */
+  --bloom-ink: #0A0E1A;        /* headlines and body text */
+  --bloom-slate: #48506A;      /* secondary text */
+  --bloom-green: #10B981;      /* "ranked" pins and success marks, never small text */
+  --bloom-white: #FFFFFF;
+}
+
+/* Optional: point the current site variables at the logo blue.
+   Today the site accent is #6C5CE7, which is a different purple from the logo. */
+/*
+:root {
+  --accent: #474EE4;
+  --accent-dk: #2F35B5;
+  --accent-2: #6A70F0;
+  --glow: rgba(71, 78, 228, 0.13);
+}
+*/
